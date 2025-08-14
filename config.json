@@ -1,0 +1,11 @@
+{
+    "tfs_url": "tfsprod.corp.umb.com:8080/tfs",
+    "azure_devops_organization": "<ORG_NAME>",
+    "azure_devops_project": "<PROJECT_NAME>",
+    "tfs_source_repo": "<REPO_NAME>",
+    "azure_devops_pat_token": "<PAT_TOKEN>",
+	"github_token":"GITHUB_TOKEN",
+    "github_organization": "<ORG_NAME>",
+    "github_target_repo": "<REPO_NAME>",
+	"specific_branches": "all"
+}
